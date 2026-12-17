@@ -15,7 +15,7 @@ Este repositorio es el directorio «Concursos para el aula». Lo mantienen dos a
 - Veredicto: APROBADA, CORREGIR (con los cambios exactos y la fuente) o RECHAZADA.
 
 ## 3. Publicación
-- APROBADA, o CORREGIR con los cambios aplicados y vueltos a revisar: pasa a `fichas.json`, se ejecuta `python3 build.py --base-url <url>` y se sube a `main`. GitHub Pages publica la carpeta `docs/`.
+- APROBADA, o CORREGIR con los cambios aplicados y vueltos a revisar: pasa a `fichas.json`, se ejecuta `python3 build.py --base-url https://alexfm85.github.io/concursos-educativos`, se sube a `main` y después se ejecuta `./deploy.sh`, que publica `docs/` en la rama `gh-pages` (la que sirve GitHub Pages).
 - RECHAZADA: se anota en `data/rechazadas.md` con el motivo. No se publica nada.
 - Como mucho **una ficha nueva por noche**, y más actualizaciones solo si hay cambios reales. Nada de páginas de relleno: Google castiga el contenido a escala.
 
