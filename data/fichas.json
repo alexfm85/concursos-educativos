@@ -1,0 +1,210 @@
+[
+  {
+    "id": "olimpiada-matematica-espanola-2027",
+    "titulo": "LXIII Olimpiada Matemática Española",
+    "curso": "2026-2027",
+    "organizador": "Real Sociedad Matemática Española (RSME)",
+    "area": "Matemáticas",
+    "etapas": [
+      "Bachillerato"
+    ],
+    "ambito": "Nacional (fase local por distrito universitario)",
+    "modalidad": "Individual",
+    "estado": "abierta",
+    "estado_texto": "Inscripción en cada distrito, con plazo propio (fase local el 15 y 16 de enero)",
+    "fechas": [
+      {
+        "hito": "Fase local",
+        "fecha": "15 y 16 de enero de 2027",
+        "iso": "2027-01-15"
+      },
+      {
+        "hito": "Fase nacional (Almería)",
+        "fecha": "11 al 14 de marzo de 2027",
+        "iso": "2027-03-11"
+      }
+    ],
+    "quien": "Alumnado de Bachillerato matriculado en el curso 2026-2027 en centros españoles (o extranjeros homologados), en estudios presenciales. De forma excepcional pueden participar estudiantes de cursos inferiores con excelentes capacidades, con un aval por escrito de su profesor o profesora.",
+    "como": "Se rellena el boletín de inscripción del anuncio y se envía, personalmente o a través del centro, a la delegación de la olimpiada de la comunidad o distrito universitario. Cada delegación fija su plazo, lugar y hora.",
+    "premios": "Fase local: hasta tres ganadores por cada universidad pública del distrito, con diploma y un año de membresía de estudiante de la RSME (incluye La Gaceta). Fase nacional: medallas para los 36 primeros (oro, plata y bronce en proporción 1:2:3). El Ministerio de Educación suele convocar además premios en metálico para la fase nacional.",
+    "consejo": "El plazo real lo marca tu distrito universitario, no el anuncio nacional: busca la web de la delegación de tu universidad cuanto antes, porque la fase local es a mediados de enero.",
+    "fuente_oficial": "https://www.upv.es/entidades/etsie/wp-content/uploads/2026/11/63OME_anuncio.pdf",
+    "fuente_nombre": "Anuncio oficial de la LXIII OME (RSME), publicado por la UPV",
+    "comprobado": "2026-12-17"
+  },
+  {
+    "id": "olimpiada-espanola-fisica-2027",
+    "titulo": "XXXVIII Olimpiada Española de Física",
+    "curso": "2026-2027",
+    "organizador": "Real Sociedad Española de Física (RSEF)",
+    "area": "Física",
+    "etapas": [
+      "Bachillerato"
+    ],
+    "ambito": "Nacional (fase local por distrito universitario)",
+    "modalidad": "Individual",
+    "estado": "abierta",
+    "estado_texto": "Fases locales en marcha; en algunos distritos ya hubo preselección",
+    "fechas": [
+      {
+        "hito": "Ejemplo (Valencia)",
+        "fecha": "Preselección el 22 de octubre de 2026 (ya pasada); prueba local el 23 de febrero de 2027, solo para el equipo preseleccionado",
+        "iso": "2027-02-23"
+      },
+      {
+        "hito": "Fase nacional",
+        "fecha": "Sede y fecha 2027 por confirmar (en 2026 fue en abril)",
+        "iso": ""
+      }
+    ],
+    "quien": "Alumnado de 1.º o 2.º de Bachillerato (en Valencia se exige estar matriculado en Física). Los requisitos exactos los fija cada distrito.",
+    "como": "La inscripción la tramita el centro ante la fase local de su universidad. Cada distrito publica sus bases y su calendario.",
+    "premios": "Cada fase local fija los suyos (en Valencia, una ayuda al estudio de 1.000 € si el ganador se matricula en la UV; en Valladolid, medallas). En la fase nacional, la RSEF entrega medallas de oro, plata y bronce. Los 5 primeros van a la Olimpiada Internacional y los 4 siguientes a la Iberoamericana. El Ministerio de Educación dio premios en metálico a los 10 primeros en la convocatoria de 2026.",
+    "consejo": "En algunos distritos hay una preselección en otoño y luego un curso de preparación (en Valencia, 72 h de noviembre a febrero). Pregunta en tu universidad cuanto antes, porque puede que solo se presenten a la fase local los preseleccionados.",
+    "fuente_oficial": "https://www.uv.es/uvweb/physics/en/faculty/activities-highschool-students/physics-olympics/bases-2026-2027-1286397317326.html",
+    "fuente_nombre": "Bases 2026-2027 de la fase local de Valencia (Universitat de València)",
+    "comprobado": "2026-12-17"
+  },
+  {
+    "id": "cansat-spain-2027",
+    "titulo": "Desafío CanSat Spain 2026-2027",
+    "curso": "2026-2027",
+    "organizador": "ESERO Spain (Agencia Espacial Europea), Parque de las Ciencias de Granada",
+    "area": "Tecnología, programación y espacio",
+    "etapas": [
+      "ESO",
+      "Bachillerato",
+      "FP"
+    ],
+    "ambito": "Nacional (fase regional por comunidad autónoma)",
+    "modalidad": "Por equipos",
+    "estado": "pendiente",
+    "estado_texto": "Inscripción 2026-27 sin confirmar (en 2025-26 cerró el 19 de diciembre)",
+    "fechas": [
+      {
+        "hito": "Lanzamientos regionales",
+        "fecha": "En 2026 fueron de marzo a abril, según la comunidad (fechas 2027 por confirmar)",
+        "iso": ""
+      },
+      {
+        "hito": "Competición nacional",
+        "fecha": "Mayo de 2027, por confirmar (en 2026, el 12 y 13 de mayo en Talavera la Real)",
+        "iso": ""
+      },
+      {
+        "hito": "CanSat Space Engineering Summit (ESA, Países Bajos)",
+        "fecha": "Del 30 de junio al 2 de julio de 2027",
+        "iso": "2027-06-30"
+      }
+    ],
+    "quien": "Equipos de 3 a 6 estudiantes de 14 a 19 años, matriculados en secundaria (no universitarios), con un docente o mentor responsable.",
+    "como": "Inscripción del equipo en el formulario de ESERO Spain. En la edición 2025-2026 el plazo fue del 1 de octubre al 19 de diciembre; algunas comunidades (como Canarias) hacen su propia convocatoria.",
+    "premios": "El equipo ganador nacional viaja al centro técnico de la ESA en los Países Bajos (CanSat Space Engineering Summit).",
+    "consejo": "Si llegas tarde a la inscripción nacional, mira la convocatoria propia de tu comunidad y la formación para docentes que ofrecen algunas consejerías (por ejemplo, Canarias).",
+    "fuente_oficial": "https://education.esa.int/cansat_2026-2027_challenge_your_students_to_build_a_can-sized_satellite/",
+    "fuente_nombre": "ESA Education: CanSat 2026-2027",
+    "comprobado": "2026-12-17"
+  },
+  {
+    "id": "first-lego-league-bioglow-2027",
+    "titulo": "FIRST LEGO League BIOGLOW (temporada 2026-2027)",
+    "curso": "2026-2027",
+    "organizador": "FIRST y LEGO Education; en España, Asociación Ingeniera Soy",
+    "area": "Robótica y programación",
+    "etapas": [
+      "Primaria",
+      "ESO"
+    ],
+    "ambito": "Internacional (eventos clasificatorios en España y final nacional)",
+    "modalidad": "Por equipos",
+    "estado": "pendiente",
+    "estado_texto": "Temporada en curso; confirma si aún se admiten equipos",
+    "fechas": [
+      {
+        "hito": "Eventos clasificatorios en España",
+        "fecha": "Invierno de 2027 (en ediciones anteriores, de enero a marzo)",
+        "iso": ""
+      },
+      {
+        "hito": "Gran Final España",
+        "fecha": "Por confirmar (en ediciones anteriores, finales de marzo)",
+        "iso": ""
+      }
+    ],
+    "quien": "En España: Challenge de 10 a 16 años y Explore de 6 a 9 años (rangos internacionales de FIRST: 9-16 y 6-10).",
+    "como": "Inscripción del equipo en la web de FIRST LEGO League España y elección de un evento clasificatorio cercano.",
+    "premios": "Los mejores equipos de cada clasificatorio pasan a la Gran Final España, y de ahí a torneos internacionales.",
+    "consejo": "Es la última temporada con este nombre: LEGO deja la colaboración con FIRST y lanza su propia LEGO League en 2027-2028. El material SPIKE servirá en esa primera temporada, pero desde 2028-2029 el hardware de juego será solo el kit LEGO Education Computer Science & AI.",
+    "fuente_oficial": "https://education.lego.com/es-es/lego-league/program-update/",
+    "fuente_nombre": "LEGO Education: anuncio sobre FIRST LEGO League y LEGO League",
+    "comprobado": "2026-12-17"
+  },
+  {
+    "id": "certamen-jovenes-investigadores-2027",
+    "titulo": "Certamen Jóvenes Investigadores (edición 2027)",
+    "curso": "2026-2027",
+    "organizador": "Ministerio de Ciencia, Innovación y Universidades e Instituto de la Juventud (INJUVE)",
+    "area": "Investigación científica o tecnológica (cualquier área)",
+    "etapas": [
+      "ESO",
+      "Bachillerato",
+      "FP"
+    ],
+    "ambito": "Nacional",
+    "modalidad": "Individual o equipos de hasta 3",
+    "estado": "proxima",
+    "estado_texto": "Próxima convocatoria (prevista en primavera de 2027)",
+    "fechas": [
+      {
+        "hito": "Plazo de la edición 2026 (referencia)",
+        "fecha": "21 de mayo al 10 de junio de 2026",
+        "iso": ""
+      },
+      {
+        "hito": "Convocatoria 2027",
+        "fecha": "Por publicar; previsiblemente mayo-junio de 2027",
+        "iso": ""
+      }
+    ],
+    "quien": "Jóvenes de 15 a 20 años matriculados en ESO, Bachillerato o FP, de forma individual o en grupos de hasta tres.",
+    "como": "Solicitud en la sede electrónica del ministerio cuando se publique el extracto en el BOE. El plazo suele ser corto (unos diez días hábiles), así que el trabajo tiene que estar hecho antes.",
+    "premios": "Edición 2026: un premio especial de 5.000 € y siete primeros premios de 4.000 €; los mejores trabajos pueden ir al certamen europeo EUCYS.",
+    "consejo": "El plazo es muy corto: es un concurso para presentar un proyecto de investigación ya terminado, así que conviene empezar a trabajarlo en el segundo trimestre.",
+    "fuente_oficial": "https://www.ciencia.gob.es/Convocatorias/2026/CJI2026.html",
+    "fuente_nombre": "Ministerio de Ciencia: XXXVII Certamen Jóvenes Investigadores 2026",
+    "comprobado": "2026-12-17"
+  },
+  {
+    "id": "olimpiada-quimica-2027",
+    "titulo": "Olimpiada de Química 2027",
+    "curso": "2026-2027",
+    "organizador": "Real Sociedad Española de Química y universidades (fase local)",
+    "area": "Química",
+    "etapas": [
+      "Bachillerato"
+    ],
+    "ambito": "Nacional (fase local por distrito universitario)",
+    "modalidad": "Individual",
+    "estado": "pendiente",
+    "estado_texto": "Fases locales con fecha en algunos distritos; fase nacional 2027 por confirmar",
+    "fechas": [
+      {
+        "hito": "Fase local (Valencia)",
+        "fecha": "12 de marzo de 2027, solo para preseleccionados (la inscripción a la preselección cerró el 6 de noviembre de 2026)",
+        "iso": "2027-03-12"
+      },
+      {
+        "hito": "Fase nacional 2027",
+        "fecha": "Por confirmar",
+        "iso": ""
+      }
+    ],
+    "quien": "Alumnado de 1.º o 2.º de Bachillerato matriculado en Química (requisito de Valencia; consulta tu distrito).",
+    "como": "Inscripción en la universidad de tu distrito. Algunas hacen antes una prueba de preselección con inscripción en otoño.",
+    "premios": "Cada fase local fija sus premios (en Valencia, 6 ganadores y una ayuda al estudio de 1.000 € para el primero si se matricula en la UV). Los ganadores locales van a la fase nacional. El Ministerio de Educación, FP y Deportes concedió en 2026 diez premios de 500 a 1.000 € y paga el viaje a la Internacional y a la Iberoamericana a los 4 primeros.",
+    "consejo": "Revisa si tu universidad hace preselección: en algunas el plazo de inscripción cierra en noviembre.",
+    "fuente_oficial": "https://www.uv.es/diuvdocs/Olimpiades/OliQuimica/Bases_OlimpQuimica_26-27_cast_def.pdf",
+    "fuente_nombre": "Bases 2026-2027 de la fase local de Valencia (Universitat de València)",
+    "comprobado": "2026-12-17"
+  }
+]
