@@ -206,5 +206,53 @@
     "fuente_oficial": "https://www.uv.es/diuvdocs/Olimpiades/OliQuimica/Bases_OlimpQuimica_26-27_cast_def.pdf",
     "fuente_nombre": "Bases 2026-2027 de la fase local de Valencia (Universitat de València)",
     "comprobado": "2026-12-17"
+  },
+  {
+    "id": "olimpiada-biologia-2027",
+    "titulo": "Olimpiada de Biología 2027",
+    "curso": "2026-2027",
+    "organizador": "Olimpiada Española de Biología (OEB); la fase autonómica la organiza en cada comunidad una entidad distinta (universidades, colegios oficiales de biólogos u otras); en la Comunitat Valenciana, la Universitat de València",
+    "area": "Biología",
+    "etapas": [
+      "Bachillerato"
+    ],
+    "ambito": "Nacional (fase autonómica previa)",
+    "modalidad": "Individual",
+    "estado": "proxima",
+    "estado_texto": "En la Comunitat Valenciana, inscripción del 11 de enero al 1 de febrero de 2027; en otras comunidades los plazos varían",
+    "fechas": [
+      {
+        "hito": "Inscripción (Comunitat Valenciana)",
+        "fecha": "Del 11 de enero al 1 de febrero de 2027",
+        "iso": "2027-01-11"
+      },
+      {
+        "hito": "Prueba de la fase autonómica (Comunitat Valenciana)",
+        "fecha": "12 de febrero de 2027, 16:00 h (en Valencia, en el Aulario Interfacultativo del Campus de Burjassot; la prueba es simultánea en las tres provincias)",
+        "iso": "2027-02-12"
+      },
+      {
+        "hito": "Resultados y finalistas (Comunitat Valenciana)",
+        "fecha": "19 de febrero de 2027",
+        "iso": "2027-02-19"
+      },
+      {
+        "hito": "Fase nacional (Universidad de Murcia)",
+        "fecha": "11 al 14 de marzo de 2027",
+        "iso": "2027-03-11"
+      },
+      {
+        "hito": "Entrega de premios (Comunitat Valenciana)",
+        "fecha": "9 de abril de 2027",
+        "iso": "2027-04-09"
+      }
+    ],
+    "quien": "En la Comunitat Valenciana, alumnado matriculado en el curso 2026-2027 en Biología de 2.º de Bachillerato. Los requisitos los fija cada comunidad.",
+    "como": "En la Comunitat Valenciana, inscripción individual en la web de la Universitat de València (uv.es/incorporaciouv) del 11 de enero al 1 de febrero de 2027. En otras comunidades, consulta quién organiza la fase autonómica en la web de la OEB (olimpiadadebiologia.edu.es): los plazos y la forma de inscribirse varían, y en alguna (por ejemplo, Cataluña) la inscripción ya ha cerrado.",
+    "premios": "En la Comunitat Valenciana (fase organizada por la Universitat de València), una ayuda al estudio de 1.000 € para el alumnado ganador si se matricula en primer curso de una titulación en un centro propio de la Universitat de València (se puede hacer efectiva en los dos cursos siguientes; solo una ayuda aunque se gane más de una olimpiada); las entidades colaboradoras dan sus propios premios. Los premios de la fase nacional 2027 están por confirmar.",
+    "consejo": "En la fase valenciana la prueba es un test de 100 preguntas en dos horas, con penalización por error, sobre la Biología de 4.º de ESO y 1.º de Bachillerato (Biología y Geología, sin la parte de Geología) y la Biología de 2.º de Bachillerato (sin Microbiología e Inmunología). Practica con los exámenes de años anteriores y apúntate como muy tarde el 1 de febrero.",
+    "fuente_oficial": "https://www.uv.es/diuvdocs/Olimpiades/OlimpBiologia/Bases_OlimpBio_26-27_sp_def.pdf",
+    "fuente_nombre": "Bases de la XXIV Olimpiada de Biología, fase autonómica Valencia 2027 (Universitat de València)",
+    "comprobado": "2026-12-18"
   }
 ]

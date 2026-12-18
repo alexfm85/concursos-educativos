@@ -1,6 +1,5 @@
 # Convocatorias por añadir
 
-- Olimpiada de Biología 2027 (fase local por distrito; en Valencia, inscripción en enero)
 - Olimpiada de Geología 2027
 - Olimpiada Informática Española 2027
 - Olimpiada de Economía 2027
