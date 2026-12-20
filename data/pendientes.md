@@ -12,4 +12,3 @@
 - Premios Zinkers (Fundación Repsol)
 - Concurso Va De Dades! (estadística, Comunitat Valenciana)
 - Ciencia en Acción 2027
-- Mission Space Lab (ESA; fecha límite 22 de febrero de 2027, pendiente de confirmar)

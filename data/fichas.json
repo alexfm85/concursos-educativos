@@ -254,5 +254,51 @@
     "fuente_oficial": "https://www.uv.es/diuvdocs/Olimpiades/OlimpBiologia/Bases_OlimpBio_26-27_sp_def.pdf",
     "fuente_nombre": "Bases de la XXIV Olimpiada de Biología, fase autonómica Valencia 2027 (Universitat de València)",
     "comprobado": "2026-12-18"
+  },
+  {
+    "id": "astro-pi-mission-space-lab-2027",
+    "titulo": "European Astro Pi Challenge 2026-2027: Mission Space Lab",
+    "curso": "2026-2027",
+    "organizador": "Agencia Espacial Europea (ESA Education) en colaboración con la Raspberry Pi Foundation",
+    "area": "Programación y espacio",
+    "etapas": [
+      "Primaria",
+      "ESO",
+      "Bachillerato",
+      "FP"
+    ],
+    "ambito": "Internacional (estados miembros de la ESA, entre ellos España, y otros países asociados)",
+    "modalidad": "Por equipos",
+    "estado": "abierta",
+    "estado_texto": "Inscripción y envío de programas abiertos hasta el 22 de febrero de 2027 a las 12:00 (hora CET)",
+    "fechas": [
+      {
+        "hito": "Apertura de inscripción",
+        "fecha": "14 de septiembre de 2026 (ya abierta)",
+        "iso": "2026-09-14"
+      },
+      {
+        "hito": "Fin de inscripción y envío de programas",
+        "fecha": "22 de febrero de 2027, a las 12:00 (CET)",
+        "iso": "2027-02-22"
+      },
+      {
+        "hito": "Ejecución de los programas en la Estación Espacial Internacional",
+        "fecha": "Entre abril y mayo de 2027 (se avisa a finales de abril de qué programas vuelan)",
+        "iso": ""
+      },
+      {
+        "hito": "Envío de resultados, datos y certificados",
+        "fecha": "Entre mayo y junio de 2027",
+        "iso": ""
+      }
+    ],
+    "quien": "Equipos de 2 a 6 jóvenes de 19 años o menos en el momento del envío, matriculados a tiempo completo en un centro de primaria o secundaria (o en educación en casa certificada) de un estado miembro de la ESA, como España. Al menos la mitad del equipo debe tener la nacionalidad de uno de los países admitidos. La misión se recomienda de 12 a 19 años y cada equipo necesita un mentor (docente, educador, padre o madre, responsable scout o responsable de un club de programación como Code Club o CoderDojo), que puede supervisar hasta 10 equipos.",
+    "como": "El mentor inscribe a los equipos en el formulario de la web oficial de Astro Pi. Los equipos escriben un programa en Python que recoge datos con los sensores (Sense HAT) o la cámara de los ordenadores Astro Pi de la Estación Espacial y los guarda en un archivo; el programa debe durar menos de 10 minutos y el envío se hace en inglés.",
+    "premios": "No hay premios en metálico. Los programas que cumplen las normas se ejecutan durante 10 minutos en la Estación Espacial Internacional, y cada equipo recibe sus datos e imágenes y un certificado con la hora y la posición orbital de la ejecución. Los equipos cuyos programas consiguen el estado de vuelo están invitados a una sesión virtual de preguntas en directo con un experto en vuelos espaciales tripulados de la ESA.",
+    "consejo": "Si el grupo es de primaria o empieza desde cero, la Mission Zero del mismo programa es más sencilla (un programa que muestra una imagen en la pantalla del Astro Pi, en unos 60 minutos) y su plazo acaba el 22 de marzo de 2027 a las 12:00 (CET).",
+    "fuente_oficial": "https://astro-pi.org/mission-space-lab/",
+    "fuente_nombre": "Astro Pi (ESA y Raspberry Pi Foundation): Mission Space Lab",
+    "comprobado": "2026-12-20"
   }
 ]
