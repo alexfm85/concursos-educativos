@@ -300,5 +300,74 @@
     "fuente_oficial": "https://astro-pi.org/mission-space-lab/",
     "fuente_nombre": "Astro Pi (ESA y Raspberry Pi Foundation): Mission Space Lab",
     "comprobado": "2026-12-20"
+  },
+  {
+    "id": "olimpiada-geologia-2027",
+    "titulo": "XVIII Olimpiada Española de Geología 2027",
+    "curso": "2026-2027",
+    "organizador": "Asociación Española para la Enseñanza de las Ciencias de la Tierra (AEPECT), en colaboración con la Sociedad Geológica de España; las fases territoriales las organizan universidades y otras entidades (en Alicante, la Universidad de Alicante)",
+    "area": "Geología",
+    "etapas": [
+      "ESO",
+      "Bachillerato"
+    ],
+    "ambito": "Nacional (fase territorial previa)",
+    "modalidad": "Individual (algunas fases incluyen además una prueba por equipos)",
+    "estado": "abierta",
+    "estado_texto": "Inscripción abierta en Valencia y Aragón hasta el 15 de enero de 2027 y en Alicante hasta principios de febrero (apúntate antes del 7); en Galicia el plazo cerró el 20 de diciembre; en otros territorios los plazos varían",
+    "fechas": [
+      {
+        "hito": "Inscripción en la fase de Valencia (GEOLVAL)",
+        "fecha": "Del 11 de diciembre de 2026 al 15 de enero de 2027",
+        "iso": "2027-01-15"
+      },
+      {
+        "hito": "Inscripción en la fase aragonesa",
+        "fecha": "Hasta el 15 de enero de 2027, según el cartel oficial (las bases ponen «2025» por errata)",
+        "iso": "2027-01-15"
+      },
+      {
+        "hito": "Fase de Valencia (GEOLVAL)",
+        "fecha": "29 de enero de 2027, de 9:30 a 14:30 h, en el Campus de Burjassot",
+        "iso": "2027-01-29"
+      },
+      {
+        "hito": "Fase aragonesa (Zaragoza)",
+        "fecha": "5 de febrero de 2027, en la Facultad de Ciencias de la Universidad de Zaragoza",
+        "iso": "2027-02-05"
+      },
+      {
+        "hito": "Inscripción en la fase de Alicante",
+        "fecha": "Del 1 de diciembre de 2026 al 8 de febrero de 2027 (en el calendario de las bases figura el 7 de febrero)",
+        "iso": "2027-02-07"
+      },
+      {
+        "hito": "Fase gallega",
+        "fecha": "17 de febrero de 2027 (la inscripción cerró el 20 de diciembre de 2026)",
+        "iso": "2027-02-17"
+      },
+      {
+        "hito": "Prueba de la fase de Alicante",
+        "fecha": "19 de febrero de 2027, a las 9:00 h, en la Facultad de Ciencias de la Universidad de Alicante",
+        "iso": "2027-02-19"
+      },
+      {
+        "hito": "Fase nacional (Villablino, León)",
+        "fecha": "13 de marzo de 2027",
+        "iso": "2027-03-13"
+      },
+      {
+        "hito": "Olimpiada internacional (Shimane, Japón)",
+        "fecha": "Del 22 al 28 de agosto de 2027",
+        "iso": "2027-08-22"
+      }
+    ],
+    "quien": "Alumnado de 4.º de ESO o de Bachillerato. En Alicante, Valencia y Aragón, además, no haber cumplido 19 años antes del 1 de julio de 2027. El máximo por centro cambia según el territorio: en Alicante, 8 estudiantes si el docente que los prepara es miembro de la AEPECT y 6 si no lo es; en Valencia, 12 si el centro o el docente es socio de la AEPECT y 9 si no lo es; en Galicia, 6; en Aragón, 10.",
+    "como": "Cada fase territorial tiene su propia inscripción. En Alicante se hace con el formulario de la web de la Facultad de Ciencias y hay que aportar la autorización del centro, firmada y sellada, y la autorización legal si la persona es menor de edad. En Aragón inscribe el profesorado del centro.",
+    "premios": "En Alicante, diploma y obsequios de la universidad para las tres primeras personas. Las dos primeras van a la fase nacional (la tercera, solo si la participación supera la cifra que fija la organización nacional), con ayuda para los gastos de hasta 500 € por estudiante y 1.000 € en total. En Aragón, matrícula gratuita del primer curso en la Universidad de Zaragoza para la mejor clasificación. En Valencia, ayuda al estudio de 1.000 € para las cuatro primeras personas, que solo se cobra al matricularse en primero de un grado en un centro propio de la Universitat de València (no se concede a quien gane cursando 4.º de ESO). Los premios de la fase nacional 2027 están por confirmar.",
+    "consejo": "En Alicante la prueba es un test de respuesta única con entre 30 y 60 segundos por pregunta, y cada tres errores restan un acierto; dejar en blanco no penaliza. Incluye geodinámica interna, mineralogía, petrología, estratigrafía, paleontología, geomorfología y cortes geológicos sencillos. La web de la Facultad publica exámenes de años anteriores para practicar.",
+    "fuente_oficial": "https://ciencias.ua.es/es/actividades/olimpiadas-cientificas/olimpiada-de-geologia.html",
+    "fuente_nombre": "XVIII Olimpiada de Geología, fase de Alicante (Facultad de Ciencias, Universidad de Alicante)",
+    "comprobado": "2026-12-21"
   }
 ]
