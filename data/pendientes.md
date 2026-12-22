@@ -1,6 +1,5 @@
 # Convocatorias por añadir
 
-- Olimpiada Informática Española 2027
 - Olimpiada de Economía 2027
 - Olimpiada de Filosofía 2027
 - Premios Alianza STEAM (Ministerio de Educación), edición 2027

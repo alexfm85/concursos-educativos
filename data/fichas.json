@@ -369,5 +369,50 @@
     "fuente_oficial": "https://ciencias.ua.es/es/actividades/olimpiadas-cientificas/olimpiada-de-geologia.html",
     "fuente_nombre": "XVIII Olimpiada de Geología, fase de Alicante (Facultad de Ciencias, Universidad de Alicante)",
     "comprobado": "2026-12-21"
+  },
+  {
+    "id": "olimpiada-informatica-espanola-2027",
+    "titulo": "XXXI Olimpiada Informática Española (OIE 2027)",
+    "curso": "2026-2027",
+    "organizador": "Olimpiada Informática Española (asociación sin ánimo de lucro), convocada bajo los auspicios de la Fundación Aula Escola Europea y con la colaboración de la CODDII (Conferencia de Directores y Decanos de Ingeniería Informática); la final de 2027 la organiza la Escola Politècnica Superior de la Universitat de les Illes Balears (UIB)",
+    "area": "Informática y programación",
+    "etapas": [
+      "ESO",
+      "Bachillerato",
+      "FP"
+    ],
+    "ambito": "Nacional (con olimpiadas regionales previas)",
+    "modalidad": "Individual",
+    "estado": "abierta",
+    "estado_texto": "Inscripción abierta en varias olimpiadas regionales (en Madrid, hasta el 10 de enero de 2027); cada regional fija su plazo y se celebra en enero o febrero de 2027 (consúltalo en la web de la tuya); repesca en línea el 3 de marzo",
+    "fechas": [
+      {
+        "hito": "Olimpiadas regionales",
+        "fecha": "Entre enero y febrero de 2027; la fecha y el plazo de inscripción los fija cada olimpiada regional",
+        "iso": ""
+      },
+      {
+        "hito": "Clasificatorio de repesca en línea",
+        "fecha": "3 de marzo de 2027, de 18:00 a 21:30 h (hora peninsular); la inscripción en el formulario de la web de la OIE 2027 se cierra la medianoche anterior",
+        "iso": "2027-03-03"
+      },
+      {
+        "hito": "Final nacional (Escola Politècnica Superior, UIB, Illes Balears)",
+        "fecha": "Del 9 al 11 de abril de 2027",
+        "iso": "2027-04-09"
+      },
+      {
+        "hito": "Olimpiada Internacional de Informática (IOI), Alemania",
+        "fecha": "Finales de agosto de 2027 (solo para la selección española)",
+        "iso": ""
+      }
+    ],
+    "quien": "Estudiantes de ESO, Bachillerato y ciclos de grado medio (o equivalente). A la final llegan los ganadores que propone cada olimpiada regional y los 10 mejores del clasificatorio de repesca en línea; además, el ganador de la edición anterior está invitado si sigue cumpliendo los requisitos. Para entrar en la repesca hay que haber participado en la olimpiada regional que corresponda (salvo que esa regional no se celebre o lo autorice). Hay que estar matriculado en ESO, Bachillerato o grado medio en un centro de España (o tener nacionalidad española) y tener menos de 20 años el 1 de julio de 2027. La web nacional no indica un máximo por centro.",
+    "como": "Primero, inscríbete cuanto antes en la olimpiada regional de tu comunidad (la lista y sus webs están en olimpiada-informatica.org/participa); cada una fija su propio plazo, que puede cerrar ya en enero. Si no te clasificas, apúntate a la repesca con el formulario de la web de la OIE 2027; hay que inscribirse de nuevo cada edición y la admisión depende de que la olimpiada regional confirme tu participación. Los concursos de la OIE son gratuitos.",
+    "premios": "Según la web de la OIE: medallas de oro, plata y bronce para los 12 primeros, con premios en metálico de 1.000 €, 750 € o 500 € para los 10 primeros; 1.000 € para la participante femenina mejor clasificada y otros 1.000 € para la segunda; menciones especiales a la mejor clasificación de ESO y a los mejores debuts. Mención de honor para los 12 primeros de cada día que no obtengan medalla. Los cuatro primeros forman la selección española que va a la IOI, y los seis primeros van también a la Olimpiada Iberoamericana (OII) y a la de Europa Occidental (WEOI). Los finalistas no pagan el viaje ni el alojamiento de la final (el alojamiento lo cubre la OIE y el traslado, la olimpiada regional correspondiente).",
+    "consejo": "Según la web y la normativa de la OIE, los lenguajes de la final son C++ y Python (el reglamento de la web de la edición, sin actualizar desde 2023, cita también Java y avisa de que no todos los subproblemas se pueden resolver en Python). Ese reglamento indica que la final dura dos días, con cuatro horas y cinco problemas por día divididos en subproblemas puntuados, en GNU/Linux. Practicar con los problemas de ediciones anteriores y con jueces en línea es la mejor preparación.",
+    "fuente_oficial": "https://2027.olimpiada-informatica.org/index.html",
+    "fuente_nombre": "XXXI Olimpiada Informática Española (web oficial de la edición 2027)",
+    "comprobado": "2026-12-22"
   }
 ]
