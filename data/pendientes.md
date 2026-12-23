@@ -1,7 +1,6 @@
 # Convocatorias por añadir
 
 - Olimpiada de Economía 2027
-- Olimpiada de Filosofía 2027
 - Premios Alianza STEAM (Ministerio de Educación), edición 2027
 - Olimpiada Matemática Junior / Olimpiada Matemática de 2.º de ESO (FESPM)
 - Premios Extraordinarios de ESO y Bachillerato (por comunidad; empezar por Galicia)

@@ -414,5 +414,84 @@
     "fuente_oficial": "https://2027.olimpiada-informatica.org/index.html",
     "fuente_nombre": "XXXI Olimpiada Informática Española (web oficial de la edición 2027)",
     "comprobado": "2026-12-22"
+  },
+  {
+    "id": "olimpiada-filosofica-espana-2027",
+    "titulo": "XIV Olimpiada Filosófica de España (OFE 2027)",
+    "curso": "2026-2027",
+    "organizador": "Olimpiada Filosófica de España, integrada en la Red Española de Filosofía (REF); las fases autonómicas las organizan asociaciones regionales (por ejemplo, la Asociación Olimpiada Filosófica de Castilla y León, la Olimpiada Filosófica de Madrid o la Asociación Olimpiada Filosófica de Canarias con la Universidad de La Laguna)",
+    "area": "Filosofía",
+    "etapas": [
+      "ESO",
+      "Bachillerato"
+    ],
+    "ambito": "Nacional (con fases autonómicas previas)",
+    "modalidad": "Individual",
+    "estado": "abierta",
+    "estado_texto": "Inscripción abierta en algunas fases autonómicas (en Castilla y León, centros hasta el 29 de enero de 2027; en la Comunitat Valenciana, a través de la Universitat de València, hasta el 20 de enero de 2027); en Madrid cerró el 22 de noviembre; en otras comunidades consulta la web de tu fase; final nacional el 16 y 17 de abril de 2027 en Teruel",
+    "fechas": [
+      {
+        "hito": "Inscripción (Comunitat Valenciana, Universitat de València)",
+        "fecha": "Hasta el 20 de enero de 2027",
+        "iso": "2027-01-20"
+      },
+      {
+        "hito": "Inscripción de centros (Castilla y León)",
+        "fecha": "Hasta el 29 de enero de 2027",
+        "iso": "2027-01-29"
+      },
+      {
+        "hito": "Prueba de la fase local (Comunitat Valenciana, Universitat de València)",
+        "fecha": "29 de enero de 2027",
+        "iso": "2027-01-29"
+      },
+      {
+        "hito": "Ejercicio presencial de disertación y ensayo internacional (Madrid)",
+        "fecha": "2 de febrero de 2027 (la inscripción de centros en Madrid cerró el 22 de noviembre de 2026)",
+        "iso": "2027-02-02"
+      },
+      {
+        "hito": "Entrega de trabajos (Castilla y León)",
+        "fecha": "Hasta el 5 de febrero de 2027",
+        "iso": "2027-02-05"
+      },
+      {
+        "hito": "Envío de dilema, fotografía y vídeo (Madrid)",
+        "fecha": "Hasta el 11 de febrero de 2027",
+        "iso": "2027-02-11"
+      },
+      {
+        "hito": "Final autonómica de Castilla y León (Universidad de Salamanca)",
+        "fecha": "5 de marzo de 2027",
+        "iso": "2027-03-05"
+      },
+      {
+        "hito": "Entrega de premios de Madrid",
+        "fecha": "11 de marzo de 2027",
+        "iso": "2027-03-11"
+      },
+      {
+        "hito": "Final autonómica de Canarias (Universidad de La Laguna)",
+        "fecha": "12 de marzo de 2027",
+        "iso": "2027-03-12"
+      },
+      {
+        "hito": "Fase autonómica de la Comunitat Valenciana (Castellón)",
+        "fecha": "12 de marzo de 2027",
+        "iso": "2027-03-12"
+      },
+      {
+        "hito": "Fase nacional (Teruel, Aragón)",
+        "fecha": "16 y 17 de abril de 2027",
+        "iso": "2027-04-16"
+      }
+    ],
+    "quien": "Alumnado de ESO (sobre todo 3.º y 4.º; en Madrid, también 2.º de ESO en dilema moral) y de Bachillerato. La disertación es para Bachillerato y el dilema moral para 3.º y 4.º de ESO; la fotografía y el vídeo filosóficos, para 3.º y 4.º de ESO y Bachillerato. El ensayo internacional es para Bachillerato en Castilla y León (solo en inglés) y en Madrid (inglés, francés o alemán), y para 3.º y 4.º de ESO y Bachillerato en Canarias (inglés, francés o alemán). A la fase nacional van los ganadores de las fases autonómicas (en Madrid, el primer y el segundo premio de disertación, dilema, fotografía y vídeo). En la Comunitat Valenciana (Universitat de València) solo participa alumnado de 1.º y 2.º de Bachillerato, con una prueba presencial de disertación. Las bases de cada comunidad pueden variar.",
+    "como": "Inscríbete en la fase autonómica de tu comunidad a través de tu profesor o profesora; no hay inscripción directa en la fase nacional. En la mayoría de las fases se inscribe el centro y paga una cuota: en Castilla y León, 50 € por centro, con un formulario y el justificante de pago, y un máximo de dos trabajos por modalidad; en Madrid (plazo ya cerrado), de 30 € a 100 € según el número de modalidades. En la Comunitat Valenciana (Universitat de València), en cambio, la inscripción es individual, avalada por un docente (máximo 10 alumnos por docente), y las bases no mencionan cuota. El tema de esta edición, común a todas las modalidades, es «El amor: saber, deseo y comunidad».",
+    "premios": "Los premios los fija cada fase autonómica: en Madrid hay primer, segundo y tercer premio por modalidad (en cartel, solo primer premio) (cheque regalo de cuantía aún por determinar, camiseta, libro, diploma y póster); al primer y segundo premio se les financia la participación en la fase nacional (salvo el viaje), y los finalistas reciben camiseta, libro y diploma. En la fase local de la Universitat de València, el ganador recibe una ayuda al estudio de 1.000 € si se matricula en un grado de la UV. Los ganadores autonómicos representan a su comunidad en la fase nacional. Los premios de la fase nacional 2027 están por confirmar.",
+    "consejo": "En disertación y ensayo internacional suele haber una prueba presencial de escritura (en Madrid, el 2 de febrero); en algunas finales (por ejemplo, Castilla y León) los finalistas de disertación y dilema escriben un nuevo trabajo y los tres mejores lo leen ante un tribunal y responden preguntas; en fotografía y vídeo, los tres finalistas hacen una presentación oral de hasta 5 minutos. Conviene trabajar el tema «El amor: saber, deseo y comunidad» en clase desde ya y comprobar los plazos de tu comunidad, porque algunas ya han cerrado la inscripción.",
+    "fuente_oficial": "https://www.ull.es/portal/noticias/2026/12/11/la-universidad-de-la-laguna-acogera-la-final-autonomica-de-la-xiv-olimpiada-filosofica-de-canarias/",
+    "fuente_nombre": "Universidad de La Laguna (noticia de la XIV Olimpiada Filosófica de Canarias); además, webs de las fases de Castilla y León (olimpiadafilosofica.com), Madrid (olimpiadafilosoficamadrid.es) y Comunitat Valenciana (bases de la Universitat de València)",
+    "comprobado": "2026-12-23"
   }
 ]
