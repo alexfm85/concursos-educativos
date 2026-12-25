@@ -534,5 +534,48 @@
     "fuente_oficial": "https://www.uv.es/econdocs/cooperacio_secundaria/Olimpiada-26-27/Bases_Olimpiada_Economia_26.pdf",
     "fuente_nombre": "Universitat de València: bases de la XXIV Olimpiada de Economía de la Comunitat Valenciana 2026-2027; además, Universidad Rey Juan Carlos (fase nacional 2026) y bases de la fase local de Madrid (UAM/UC3M), la UGR y la UPF (edición 2026)",
     "comprobado": "2026-12-24"
+  },
+  {
+    "id": "va-de-dades-2027",
+    "titulo": "Va De Dades! 2026-2027: Concurso Valenciano de Estadística para la Ciencia de Datos",
+    "curso": "2026-2027",
+    "organizador": "Universidad Miguel Hernández de Elche (UMH) y Universitat de València (UV), con el patrocinio del Institut Valencià d'Estadística (IVE); es la fase local en la Comunitat Valenciana del concurso nacional «AVATAR: Descubriendo la Estadística en el país de los Datos», de la Sociedad de Estadística, Investigación Operativa y Ciencia de Datos (SEIO)",
+    "area": "Matemáticas (estadística y ciencia de datos)",
+    "etapas": [
+      "ESO",
+      "Bachillerato",
+      "FP"
+    ],
+    "ambito": "Comunitat Valenciana (fase local del concurso nacional AVATAR)",
+    "modalidad": "Individual o en grupo (hasta 4 estudiantes, con profesorado tutor del centro)",
+    "estado": "pendiente",
+    "estado_texto": "Edición 2026-2027: la inscripción estará abierta hasta el 16 de abril de 2027 y la jornada del concurso será el viernes 21 de mayo de 2027 en la Universidad Miguel Hernández (campus por confirmar). La fecha de apertura de la inscripción, el plazo de entrega del informe y los premios de esta edición están por confirmar",
+    "fechas": [
+      {
+        "hito": "Fin de la inscripción (la hace el profesorado tutor)",
+        "fecha": "Hasta el 16 de abril de 2027 (fecha de apertura por confirmar)",
+        "iso": "2027-04-16"
+      },
+      {
+        "hito": "Entrega del informe escrito",
+        "fecha": "Por confirmar (las bases de ediciones anteriores remiten el plazo a la web del concurso)"
+      },
+      {
+        "hito": "Jornada del concurso (Universidad Miguel Hernández; campus por confirmar)",
+        "fecha": "Viernes 21 de mayo de 2027 (la web no detalla si es la presentación de trabajos o la entrega de premios; en la edición anterior, el acto de entrega de premios fue el 15 de mayo de 2026 en Burjassot)",
+        "iso": "2027-05-21"
+      },
+      {
+        "hito": "Fase nacional (AVATAR, SEIO)",
+        "fecha": "Por confirmar"
+      }
+    ],
+    "quien": "Alumnado de ESO, Bachillerato y Ciclos Formativos de centros de la Comunitat Valenciana, individualmente o en grupos de un máximo de 4 estudiantes. Cada grupo debe estar tutorizado por profesorado de su centro. Cada estudiante solo puede participar una vez. La página oficial de esta edición no detalla categorías; en ediciones anteriores hubo tres: A (1.º y 2.º de ESO), B (3.º y 4.º de ESO y FP Básica) y C (Bachillerato y Ciclos Formativos de Grado Medio).",
+    "como": "El profesorado tutor inscribe al grupo con el formulario de la web del concurso (vadedades.umh.es), indicando un correo de contacto, los datos del alumnado, el título del trabajo y el centro. El trabajo es un estudio estadístico presentado mediante un informe escrito, en cualquiera de las lenguas oficiales de la Comunitat Valenciana: debe responder a una pregunta relevante con técnicas y conceptos estadísticos y describir cómo se recogieron los datos y su descripción gráfica y numérica. En unas bases de ediciones anteriores (documento sin fecha, alojado en la web del concurso en 2022, de cuando la fase nacional era el concurso Incubadora de Sondeos y Experimentos de la SEIO), el informe tenía un máximo de 30 páginas y se acompañaba de un vídeo de hasta 5 minutos; los datos podían venir de una encuesta, un experimento o bases de datos oficiales (INE, IVE, Eurostat…). Confirma el formato de esta edición en la web del concurso.",
+    "premios": "Premios de la edición 2026-2027 por confirmar. En unas bases de ediciones anteriores (documento sin fecha, alojado en 2022), el jurado concedía como máximo un premio por categoría (más posibles menciones), con diplomas para el alumnado, el profesorado tutor y el centro; la cuantía de los premios se anunciaba en la web del concurso. Los ganadores de cada categoría se proponían para la fase nacional de la SEIO.",
+    "consejo": "Es una buena forma de trabajar el bloque de estadística con un proyecto real: elegid pronto la pregunta y recoged los datos en el segundo trimestre para llegar con margen al 16 de abril. Revisad en la web del concurso el plazo de entrega del informe, que no tiene por qué coincidir con el de inscripción.",
+    "fuente_oficial": "https://www.uv.es/uvweb/delegacion-incorporacion-UV/es/cooperacion-secundaria/concursos/va-dades-1286288495112.html",
+    "fuente_nombre": "Universitat de València (Delegación para la Incorporación a la Universidad): página del concurso Va De Dades!; además, folleto de la fase local 2026 (UV, https://www.uv.es/diuvdocs/Concursos/Concurs_VaDeDades/folleto26_fase_local.pdf) y bases de ediciones anteriores, documento sin fecha alojado en 2022, de la época del concurso Incubadora (UMH, https://vadedades.umh.es/files/2022/11/Bases_VaDeDades_Cas.docx.pdf)",
+    "comprobado": "2026-12-25"
   }
 ]
