@@ -69,41 +69,56 @@
     "id": "cansat-spain-2027",
     "titulo": "Desafío CanSat Spain 2026-2027",
     "curso": "2026-2027",
-    "organizador": "ESERO Spain (Agencia Espacial Europea), Parque de las Ciencias de Granada",
+    "organizador": "ESERO Spain (oficina de recursos educativos de la Agencia Espacial Europea en España, con sede en el Parque de las Ciencias de Granada), con la colaboración de las administraciones educativas de las comunidades y ciudades autónomas",
     "area": "Tecnología, programación y espacio",
     "etapas": [
       "ESO",
       "Bachillerato",
       "FP"
     ],
-    "ambito": "Nacional (fase regional por comunidad autónoma)",
+    "ambito": "Nacional (fase autonómica o regional; donde no la hay, selección en línea de ESERO Spain)",
     "modalidad": "Por equipos",
-    "estado": "pendiente",
-    "estado_texto": "Inscripción 2026-27 sin confirmar (en 2025-26 cerró el 19 de diciembre)",
+    "estado": "cerrada",
+    "estado_texto": "Inscripción cerrada el 30 de noviembre de 2026; el desafío sigue para los equipos inscritos que entregaron el PDR antes del 18 de diciembre (lanzamientos regionales en marzo-abril y final nacional el 12 y 13 de mayo de 2027 en Granada)",
     "fechas": [
       {
-        "hito": "Lanzamientos regionales",
-        "fecha": "En 2026 fueron de marzo a abril, según la comunidad (fechas 2027 por confirmar)",
+        "hito": "Inscripción de equipos (web de ESERO Spain)",
+        "fecha": "Del 24 de septiembre al 30 de noviembre de 2026, a las 23:59 (ya cerrada)",
+        "iso": "2026-11-30"
+      },
+      {
+        "hito": "Entrega del informe preliminar de diseño (PDR)",
+        "fecha": "Antes del 18 de diciembre de 2026 (ya pasada)",
+        "iso": "2026-12-18"
+      },
+      {
+        "hito": "Informe crítico de diseño (CDR) y lanzamientos o defensas regionales",
+        "fecha": "Marzo-abril de 2027; la fecha la fija cada comunidad o ciudad autónoma (o ESERO Spain donde no hay fase propia)",
         "iso": ""
       },
       {
-        "hito": "Competición nacional",
-        "fecha": "Mayo de 2027, por confirmar (en 2026, el 12 y 13 de mayo en Talavera la Real)",
-        "iso": ""
+        "hito": "Entrega del Pre-Launch Report (PLR) de los equipos ganadores regionales",
+        "fecha": "30 de abril de 2027, a las 23:59",
+        "iso": "2027-04-30"
       },
       {
-        "hito": "CanSat Space Engineering Summit (ESA, Países Bajos)",
-        "fecha": "Del 30 de junio al 2 de julio de 2027",
+        "hito": "Final nacional (Granada)",
+        "fecha": "12 y 13 de mayo de 2027 (programa provisional: el 12, verificaciones técnicas; el 13, lanzamientos, defensas y entrega de premios)",
+        "iso": "2027-05-12"
+      },
+      {
+        "hito": "Cumbre de Ingeniería Espacial CanSat de la ESA (ESTEC, Noordwijk, Países Bajos)",
+        "fecha": "Del 30 de junio al 2 de julio de 2027 (solo el equipo ganador nacional)",
         "iso": "2027-06-30"
       }
     ],
-    "quien": "Equipos de 3 a 6 estudiantes de 14 a 19 años, matriculados en secundaria (no universitarios), con un docente o mentor responsable.",
-    "como": "Inscripción del equipo en el formulario de ESERO Spain. En la edición 2025-2026 el plazo fue del 1 de octubre al 19 de diciembre; algunas comunidades (como Canarias) hacen su propia convocatoria.",
-    "premios": "El equipo ganador nacional viaja al centro técnico de la ESA en los Países Bajos (CanSat Space Engineering Summit).",
-    "consejo": "Si llegas tarde a la inscripción nacional, mira la convocatoria propia de tu comunidad y la formación para docentes que ofrecen algunas consejerías (por ejemplo, Canarias).",
-    "fuente_oficial": "https://education.esa.int/cansat_2026-2027_challenge_your_students_to_build_a_can-sized_satellite/",
-    "fuente_nombre": "ESA Education: CanSat 2026-2027",
-    "comprobado": "2026-12-17"
+    "quien": "Equipos de 3 a 6 estudiantes de 14 a 19 años matriculados en ESO, Bachillerato o Ciclos Formativos de Grado Medio (no pueden participar universitarios ni alumnado de Grado Superior), con un Team Leader (docente, educador o mentor). Al menos la mitad del equipo debe tener la nacionalidad de un Estado miembro o asociado de la ESA. También pueden participar alumnado escolarizado en casa con certificación y equipos de asociaciones, espacios maker o museos que cumplan los requisitos. Cada estudiante solo puede estar en un equipo.",
+    "como": "La inscripción se hizo en la web de ESERO Spain (del 24 de septiembre al 30 de noviembre de 2026) y es obligatoria; las comunidades con fase propia pueden pedir además un registro en su propia plataforma. Los equipos inscritos diseñan y construyen un CanSat (entre 300 y 350 g, del tamaño de una lata y con un máximo de 500 € en componentes de vuelo) que mide temperatura y presión durante el descenso y cumple una misión secundaria propia.",
+    "premios": "En la final nacional: Mejor Proyecto CanSat (el equipo ganador representa a España en la cumbre de la ESA en ESTEC), Mejor Logro Técnico, Misión Científica más Destacada, Mejor Difusión y Patrocinio y Equipo más Profesional; el jurado puede dar además un Premio Honorífico. ESERO Spain paga el alojamiento y la manutención de hasta seis estudiantes y su Team Leader en la final; ESERO Spain no paga el viaje de ida y vuelta a Granada. Los premios específicos no son acumulables.",
+    "consejo": "Si llegas tarde a esta edición, sigue la web de ESERO Spain (esero.es) para la próxima convocatoria; en 2026-2027 la inscripción fue del 24 de septiembre al 30 de noviembre. Si tu equipo sigue en el desafío, pregunta cuanto antes a tu comunidad (o a ESERO Spain, si no hay fase propia) la fecha de entrega del CDR, porque la fija cada territorio.",
+    "fuente_oficial": "https://esero.es/wp-content/uploads/2026/09/bases-del-desafio-cansat-2026-2027.pdf",
+    "fuente_nombre": "Bases oficiales de CanSat Spain 2026-2027 (ESERO Spain)",
+    "comprobado": "2026-12-27"
   },
   {
     "id": "first-lego-league-bioglow-2027",
