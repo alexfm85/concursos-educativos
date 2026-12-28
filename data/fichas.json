@@ -592,5 +592,37 @@
     "fuente_oficial": "https://www.uv.es/uvweb/delegacion-incorporacion-UV/es/cooperacion-secundaria/concursos/va-dades-1286288495112.html",
     "fuente_nombre": "Universitat de València (Delegación para la Incorporación a la Universidad): página del concurso Va De Dades!; además, folleto de la fase local 2026 (UV, https://www.uv.es/diuvdocs/Concursos/Concurs_VaDeDades/folleto26_fase_local.pdf) y bases de ediciones anteriores, documento sin fecha alojado en 2022, de la época del concurso Incubadora (UMH, https://vadedades.umh.es/files/2022/11/Bases_VaDeDades_Cas.docx.pdf)",
     "comprobado": "2026-12-25"
+  },
+  {
+    "id": "olimpiada-matematica-nacional-junior-juvenil-2027",
+    "titulo": "XXXVII Olimpiada Matemática Nacional Junior y VI Olimpiada Matemática Nacional Juvenil (Zaragoza 2027)",
+    "curso": "2026-2027",
+    "organizador": "Federación Española de Sociedades de Profesores de Matemáticas (FESPM); la fase nacional de 2027 la organiza la Sociedad Aragonesa «Pedro Sánchez Ciruelo» de Profesores de Matemáticas. Las fases previas las organiza cada sociedad federada; en 2026, la fase previa de la Junior para centros españoles en el exterior y Ceuta la organizó la FESPM en colaboración con el Ministerio de Educación, Formación Profesional y Deportes",
+    "area": "Matemáticas",
+    "etapas": [
+      "ESO"
+    ],
+    "ambito": "Nacional (con fases previas clasificatorias de cada sociedad de profesores de matemáticas federada en la FESPM; en 2026, para centros en el exterior y Ceuta, hubo una fase previa de la FESPM con el Ministerio)",
+    "modalidad": "Individual y por equipos (en la fase nacional de 2026 hubo una prueba individual y otra por equipos)",
+    "estado": "proxima",
+    "estado_texto": "Fase nacional confirmada en Zaragoza del 23 al 26 de junio de 2027. Las fechas e inscripción de las fases previas clasificatorias de cada sociedad están por confirmar",
+    "fechas": [
+      {
+        "hito": "Fases previas clasificatorias (cada sociedad federada: provinciales, regionales o autonómicas)",
+        "fecha": "Por confirmar; las fija cada sociedad (como referencia, en 2026, la fase previa de la Olimpiada Junior para alumnado de 2.º de ESO de centros españoles en el exterior y de Ceuta fue el 15 de abril, organizada por la FESPM con el Ministerio de Educación, Formación Profesional y Deportes; el alumnado de Melilla no participaba en esa fase previa porque la Sociedad Melillense de Educación Matemática hace su propia selección)"
+      },
+      {
+        "hito": "Fase nacional Junior y Juvenil (Zaragoza)",
+        "fecha": "Del 23 al 26 de junio de 2027",
+        "iso": "2027-06-23"
+      }
+    ],
+    "quien": "Alumnado de ESO: la Olimpiada Junior es para 1.º y 2.º de ESO y la Juvenil para 3.º y 4.º de ESO. A la fase nacional solo acude el alumnado clasificado en las fases previas: las de las sociedades federadas en la FESPM y, en 2026, para el exterior y Ceuta, la de la FESPM. En 2026 participaron 76 estudiantes (46 en Junior y 30 en Juvenil) de todas las comunidades autónomas y de centros españoles en el exterior.",
+    "como": "No hay inscripción directa en la fase nacional: el centro inscribe a su alumnado en la fase previa de la sociedad de profesores de matemáticas de su comunidad o provincia, siguiendo sus instrucciones y plazos. En la edición de 2026, según la FESPM, la inscripción del alumnado clasificado en la fase nacional se hacía siguiendo las instrucciones de su sociedad, adjuntando una autorización.",
+    "premios": "Por confirmar para 2027. En la edición de 2026 la FESPM publicó en su web el acta de premiados de ambas olimpiadas.",
+    "consejo": "Consulta ya la web de la sociedad de profesores de matemáticas de tu comunidad o provincia: cada una fija su fase previa y su plazo de inscripción, y conviene no esperar a junio para enterarse.",
+    "fuente_oficial": "https://fespm.es/2026/10/09/xxxvii-olimpiada-matematica-nacional-junior-y-vii-olimpiada-matematica-nacional-juvenil/",
+    "fuente_nombre": "FESPM: anuncio de la XXXVII Olimpiada Matemática Nacional Junior y VI Olimpiada Matemática Nacional Juvenil (9 de octubre de 2026); además, nota de la FESPM sobre la edición de Lugo 2026 (https://fespm.es/2026/06/23/las-olimpiadas-matematicas-nacionales-junior-y-juvenil-se-celebran-estos-dias-en-lugo/), página de Lugo 2026 (https://fespm.es/2026/06/30/xxxvi-olimpiada-matematica-nacional-junior-y-v-olimpiada-matematica-nacional-juvenil-lugo-2026/) y anuncio de la fase previa 2026 para centros en el exterior y Ceuta (https://fespm.es/2026/04/13/la-fase-previa-de-la-xxxvi-olimpiada-matematica-nacional-junior-se-celebrara-el-15-de-abril/)",
+    "comprobado": "2026-12-28"
   }
 ]
