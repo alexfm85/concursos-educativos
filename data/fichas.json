@@ -130,29 +130,44 @@
       "Primaria",
       "ESO"
     ],
-    "ambito": "Internacional (eventos clasificatorios en España y final nacional)",
+    "ambito": "Internacional (eventos locales en España, Gran Final España y torneos internacionales)",
     "modalidad": "Por equipos",
-    "estado": "pendiente",
-    "estado_texto": "Temporada en curso; confirma si aún se admiten equipos",
+    "estado": "proxima",
+    "estado_texto": "Eventos locales del 30 de enero al 13 de marzo de 2027; Gran Final España por confirmar",
     "fechas": [
       {
-        "hito": "Eventos clasificatorios en España",
-        "fecha": "Invierno de 2027 (en ediciones anteriores, de enero a marzo)",
+        "hito": "Inscripción de equipos",
+        "fecha": "Explore y Challenge (Founders) y Future Edition K8: hasta enero de 2027 o hasta fin de existencias; Explore y Challenge ya están cerradas para los eventos locales de Madrid y Barcelona. Future Edition K2: hasta mayo de 2027 (sin eventos locales)",
         "iso": ""
       },
       {
+        "hito": "Primeros eventos locales (Barcelona I y II)",
+        "fecha": "30 de enero de 2027",
+        "iso": "2027-01-30"
+      },
+      {
+        "hito": "Eventos locales en el resto de sedes",
+        "fecha": "Del 6 de febrero al 13 de marzo de 2027, según la sede (por ejemplo: Tudela, 6 de febrero; UPC Manresa, 13 de febrero; Granada, 20 y 21 de febrero; Euskadi, Galicia, Aragón, Murcia, Salamanca y otras, 27 de febrero; Alicante, Almería, Gijón, Sevilla y La Laguna, 6 de marzo; Burgos y evento en línea, 13 de marzo). Madrid, por confirmar. La organización avisa de que fechas y sedes pueden cambiar",
+        "iso": "2027-02-06"
+      },
+      {
+        "hito": "Últimos eventos locales (Burgos y evento en línea ISOY Online)",
+        "fecha": "13 de marzo de 2027",
+        "iso": "2027-03-13"
+      },
+      {
         "hito": "Gran Final España",
-        "fecha": "Por confirmar (en ediciones anteriores, finales de marzo)",
+        "fecha": "Por confirmar (la web la marca como «pendiente»)",
         "iso": ""
       }
     ],
-    "quien": "En España: Challenge de 10 a 16 años y Explore de 6 a 9 años (rangos internacionales de FIRST: 9-16 y 6-10).",
-    "como": "Inscripción del equipo en la web de FIRST LEGO League España y elección de un evento clasificatorio cercano.",
-    "premios": "Los mejores equipos de cada clasificatorio pasan a la Gran Final España, y de ahí a torneos internacionales.",
-    "consejo": "Es la última temporada con este nombre: LEGO deja la colaboración con FIRST y lanza su propia LEGO League en 2027-2028. El material SPIKE servirá en esa primera temporada, pero desde 2028-2029 el hardware de juego será solo el kit LEGO Education Computer Science & AI.",
-    "fuente_oficial": "https://education.lego.com/es-es/lego-league/program-update/",
-    "fuente_nombre": "LEGO Education: anuncio sobre FIRST LEGO League y LEGO League",
-    "comprobado": "2026-12-17"
+    "quien": "Equipos de 5 a 16 años, según la categoría: Explore, de 6 a 9 años (2 a 6 por equipo, no competitiva); Challenge, de 10 a 16 años (2 a 10 por equipo, competitiva); y, en la nueva Future Edition, K2 de 5 a 7 años (2 a 4 por equipo, no competitiva y sin eventos locales) y K8 de 8 a 16 años (4 a 10 por equipo, competitiva). La edad cuenta en el año de inicio de la temporada. La categoría Discover no se ofrece esta temporada.",
+    "como": "El equipo se inscribe en la web de FIRST LEGO League España (modalidad Founders o Future Edition) y, desde el área privada del entrenador, hace el check-in en un evento local. Los eventos suelen ser en sábado por la mañana. Una inscripción Explore Founders cuesta 99 € más IVA por equipo; Challenge Founders y Future Edition K8, 335 € más IVA; K2, 125 € más IVA (K8 puede exigir además un pack de participación).",
+    "premios": "En los eventos locales se eligen los equipos que pasan a la Gran Final España (solo pueden ir los que reciben pase). La Gran Final aún no tiene fecha. En ella se darán pases a torneos internacionales, distintos según la categoría: para Challenge y K8, once eventos (entre ellos el World Festival de Houston, el International Open Championship Spain de Málaga del 27 al 30 de mayo de 2027 y, solo para la Future Edition, la Future Edition World Finals de Grecia); para Explore, cuatro (World Festival de Houston, México, Anaheim y Pekín). La web no dice cuántos pases habrá para cada evento. El campeonato internacional de FIRST (FIRST Championship, que incluye el World Festival) será en Houston del 28 de abril al 1 de mayo de 2027.",
+    "consejo": "Si aún no tenéis equipo inscrito, mirad hoy mismo qué evento local os queda cerca: muchos son a finales de febrero y la inscripción de Explore, Challenge y K8 se cierra en enero de 2027 o al agotarse (la de Explore y Challenge ya está cerrada para los eventos de Madrid y Barcelona). Según LEGO Education, FIRST LEGO League termina con esta temporada BIOGLOW; LEGO Education lanza en agosto de 2027 su nuevo programa, LEGO League (temporada 2027-2028).",
+    "fuente_oficial": "https://firstlegoleague.soy/eventos-locales-2026-27-bioglow/",
+    "fuente_nombre": "FIRST LEGO League España (Asociación Ingeniera Soy): eventos locales 2026-27 BIOGLOW",
+    "comprobado": "2026-12-29"
   },
   {
     "id": "certamen-jovenes-investigadores-2027",
