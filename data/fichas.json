@@ -644,5 +644,51 @@
     "fuente_oficial": "https://fespm.es/2026/10/09/xxxvii-olimpiada-matematica-nacional-junior-y-vii-olimpiada-matematica-nacional-juvenil/",
     "fuente_nombre": "FESPM: anuncio de la XXXVII Olimpiada Matemática Nacional Junior y VI Olimpiada Matemática Nacional Juvenil (9 de octubre de 2026); además, nota de la FESPM sobre la edición de Lugo 2026 (https://fespm.es/2026/06/23/las-olimpiadas-matematicas-nacionales-junior-y-juvenil-se-celebran-estos-dias-en-lugo/), página de Lugo 2026 (https://fespm.es/2026/06/30/xxxvi-olimpiada-matematica-nacional-junior-y-v-olimpiada-matematica-nacional-juvenil-lugo-2026/) y anuncio de la fase previa 2026 para centros en el exterior y Ceuta (https://fespm.es/2026/04/13/la-fase-previa-de-la-xxxvi-olimpiada-matematica-nacional-junior-se-celebrara-el-15-de-abril/)",
     "comprobado": "2026-12-28"
+  },
+  {
+    "id": "ciencia-en-accion-2027",
+    "titulo": "Ciencia en Acción 2027 (XXVIII edición, final en Burgos)",
+    "curso": "2026-2027",
+    "organizador": "Ciencia en Acción, cuya presidencia ostenta la Red Innpulso (red de ciudades de la ciencia y la innovación) desde febrero de 2023; Secretaría Técnica en Viladecans (C. Antiga Riera 8, 08840). Su comité científico incluye representantes del Ministerio de Ciencia, Innovación y Universidades, el ICMAT, la RSEF, la RSEQ y la RSME, entre otros",
+    "area": "Ciencias, Matemáticas y Tecnología (divulgación científica)",
+    "etapas": [
+      "Primaria",
+      "ESO",
+      "Bachillerato",
+      "FP"
+    ],
+    "ambito": "Internacional (España y países del área iberoamericana)",
+    "modalidad": "Individual o colectiva (con un portavoz o persona de contacto)",
+    "estado": "proxima",
+    "estado_texto": "La inscripción de la XXVIII edición se abre el 1 de enero de 2027 y estará abierta hasta el 28 de mayo de 2027. La feria final será el 23, 24 y 25 de octubre de 2027 en Burgos",
+    "fechas": [
+      {
+        "hito": "Inscripción de proyectos",
+        "fecha": "Del 1 de enero al 28 de mayo de 2027",
+        "iso": "2027-05-28"
+      },
+      {
+        "hito": "Evaluación online por el jurado",
+        "fecha": "Del 1 al 21 de junio de 2027",
+        "iso": "2027-06-01"
+      },
+      {
+        "hito": "Finalistas y ganadores de las modalidades online",
+        "fecha": "28 de junio de 2027",
+        "iso": "2027-06-28"
+      },
+      {
+        "hito": "Feria de Ciencias presencial (final, Burgos)",
+        "fecha": "23, 24 y 25 de octubre de 2027",
+        "iso": "2027-10-23"
+      }
+    ],
+    "quien": "Profesorado de Primaria, Secundaria y universidad; estudiantes mayores de 16 años; investigadores; divulgadores científicos de medios de comunicación, museos u organismos relacionados con la ciencia, y cualquier persona interesada en la enseñanza y divulgación de la ciencia de cualquier país del área iberoamericana. Según las bases de 2026, los menores de 16 años pueden participar bajo la tutela de un tutor o tutora, y los proyectos deben ser de nueva creación (máximo 2 años) y no haberse presentado antes.",
+    "como": "Inscripción en la web de Ciencia en Acción: hay que darse de alta o iniciar sesión como participante y completar los datos del proyecto en el área personal, con un resumen de 15 líneas como máximo en castellano e inglés (y, si se quiere, en otra lengua oficial del Estado o en portugués), y adjuntar el proyecto siguiendo la plantilla oficial. Hay modalidades solo online (Materiales didácticos de ciencia, Trabajos de divulgación científica y Cortos científicos de hasta 20 minutos) y modalidades presenciales, con evaluación online y final en la feria (Demostraciones de física, Demostraciones de química, Laboratorio de Matemáticas, Laboratorio de biología, bioquímica y biomedicina, Laboratorio de geología, Tecnología, Informática y Robótica, Sostenibilidad y Cambio Climático, Ciencia y Valores Humanos, Puesta en escena de hasta 30 minutos, STEAM y Laboratorio de Ciencias del Universo).",
+    "premios": "Por confirmar para 2027 (la web enlaza todavía las bases de 2026). En la edición 2026, cada modalidad podía tener hasta dos primeros premios ex aequo y dos menciones de honor; los premiados recibían diploma y, el primer premio, trofeo. Las bases no indican premios en metálico. Varias modalidades llevan el nombre de una entidad (Premio RSEF, RSEQ, ICMAT, SEBBM, SGE y Fundació Ciutat de Viladecans), y, según las bases de 2026, Science on Stage selecciona entre los proyectos ganadores los que participarán en su concurso.",
+    "consejo": "En este concurso el protagonista puede ser el propio docente: si tienes una demostración, un material didáctico o un corto científico hecho con tu alumnado, prepara el resumen bilingüe con tiempo, porque la inscripción cierra el 28 de mayo de 2027.",
+    "fuente_oficial": "https://web.cienciaenaccion.org/concurso-cientifico",
+    "fuente_nombre": "Ciencia en Acción: página del concurso científico, edición XXVIII (2027); además, noticia «Burgos será la sede de Ciencia en Acción 2027» (30 de octubre de 2026: https://web.cienciaenaccion.org/burgos-sera-la-sede-de-ciencia-en-accion-2027-con-una-propuesta-que-une-patrimonio-investigacion-y), órganos de gobernanza (https://web.cienciaenaccion.org/organos-de-gobernanza), web de la Red Innpulso (https://www.redinnpulso.es/) y bases de la edición 2026 (https://web.cienciaenaccion.org/sites/default/files/2026-05/Bases%20Ciencia%20en%20Accio%CC%81n%202026.pdf)",
+    "comprobado": "2026-12-31"
   }
 ]
